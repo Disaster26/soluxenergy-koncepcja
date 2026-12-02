@@ -134,7 +134,7 @@ section{padding:96px 0}
 .pas.ciag{cursor:grabbing;scroll-snap-type:none}
 .pas::-webkit-scrollbar{height:6px}.pas::-webkit-scrollbar-thumb{background:#C5CCC7;border-radius:3px}
 .pas figure{margin:0;flex:none;scroll-snap-align:start;position:relative}
-.pas button{display:block;padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden}
+.pas figure img{border-radius:6px}
 .pas img{height:280px;width:auto;max-width:none;-webkit-user-drag:none;user-select:none}
 .pas figcaption{font-size:14px;color:var(--szary);margin-top:8px}
 .uwaga{font-size:14px;color:var(--szary);margin-top:14px}
@@ -194,15 +194,6 @@ form .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* lightbox */
-.lb{position:fixed;inset:0;z-index:80;background:rgba(6,12,6,.92);display:none;align-items:center;justify-content:center;padding:56px 16px}
-.lb.otw{display:flex}
-.lb img{max-width:100%;max-height:100%;width:auto;height:auto;border-radius:4px}
-.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:48px;height:48px;border-radius:50%;cursor:pointer;font:400 26px/1 Archivo,sans-serif}
-.lb .zam{top:12px;right:12px}
-.lb .pop{left:12px;top:50%;transform:translateY(-50%)}
-.lb .nas{right:12px;top:50%;transform:translateY(-50%)}
-.lb .podp{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#D5DCD3;font-size:14px}
 
 @media (max-width:1023px){
  .menu{display:none;position:fixed;top:72px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 16px 20px;box-shadow:0 12px 24px rgba(0,0,0,.12)}
@@ -387,22 +378,22 @@ form .btn{width:100%}
   <div class="strz"><button type="button" id="wstecz" aria-label="Poprzednie zdjęcia"><svg aria-hidden="true"><use href="#i-l"/></svg></button><button type="button" id="dalej" aria-label="Następne zdjęcia"><svg aria-hidden="true"><use href="#i-p"/></svg></button></div>
  </div>
  <div class="pas" id="pas">
-  <figure><button type="button"><img src="img/r02.webp" width="498" height="280" loading="lazy" alt="Instalacja fotowoltaiczna na dachu domu z czerwoną dachówką"></button><figcaption>Montaż 2025</figcaption></figure>
-  <figure><button type="button"><img src="img/r07.webp" width="373" height="280" loading="lazy" alt="Panele na dachu nowego domu parterowego"></button><figcaption>Montaż 2023</figcaption></figure>
-  <figure><button type="button"><img src="img/r04.webp" width="373" height="280" loading="lazy" alt="Instalacja gruntowa z czarnych paneli na trawniku"></button><figcaption>Montaż 2023</figcaption></figure>
-  <figure><button type="button"><img src="img/r14.webp" width="498" height="280" loading="lazy" alt="Panele na płaskim dachu budynku, widok z drona"></button><figcaption>Montaż 2025</figcaption></figure>
-  <figure><button type="button"><img src="img/r18.webp" width="374" height="280" loading="lazy" alt="Panele fotowoltaiczne na dachu jasnego domu"></button><figcaption>Montaż 2024</figcaption></figure>
-  <figure><button type="button"><img src="img/r27.webp" width="401" height="280" loading="lazy" alt="Duża instalacja gruntowa na konstrukcji stalowej"></button><figcaption>Montaż 2017</figcaption></figure>
-  <figure><button type="button"><img src="img/r22.webp" width="373" height="280" loading="lazy" alt="Panele na dachu piętrowego domu z balkonem"></button><figcaption>Montaż 2022</figcaption></figure>
-  <figure><button type="button"><img src="img/r06.webp" width="498" height="280" loading="lazy" alt="Panele na dachu z czerwoną dachówką, widok z góry"></button><figcaption>Montaż 2025</figcaption></figure>
-  <figure><button type="button"><img src="img/r25.webp" width="606" height="280" loading="lazy" alt="Instalacja gruntowa w ogrodzie przy domu"></button><figcaption>Montaż 2024</figcaption></figure>
-  <figure><button type="button"><img src="img/r37.webp" width="320" height="427" loading="lazy" alt="Panele na dachu domu z ogrodem"></button><figcaption>Montaż 2023</figcaption></figure>
-  <figure><button type="button"><img src="img/r28.webp" width="498" height="280" loading="lazy" alt="Panele na dachu domu, widok z drona"></button><figcaption>Montaż 2019</figcaption></figure>
-  <figure><button type="button"><img src="img/r33.webp" width="373" height="280" loading="lazy" alt="Instalacja gruntowa wśród drzew"></button><figcaption>Montaż 2017</figcaption></figure>
-  <figure><button type="button"><img src="img/r29.webp" width="373" height="280" loading="lazy" alt="Panele na dachu domu nad tarasem"></button><figcaption>Montaż 2021</figcaption></figure>
-  <figure><button type="button"><img src="img/r40.webp" width="373" height="280" loading="lazy" alt="Panele na dachu domu z czerwoną dachówką i balkonem"></button><figcaption>Montaż 2023</figcaption></figure>
-  <figure><button type="button"><img src="img/r35.webp" width="320" height="427" loading="lazy" alt="Panele na dachu domu jednorodzinnego"></button><figcaption>Montaż 2023</figcaption></figure>
-  <figure><button type="button"><img src="img/r43.webp" width="400" height="280" loading="lazy" alt="Instalacja gruntowa z dwunastu paneli"></button><figcaption>Montaż 2017</figcaption></figure>
+  <figure><img src="img/r02.webp" width="498" height="280" loading="lazy" alt="Instalacja fotowoltaiczna na dachu domu z czerwoną dachówką"><figcaption>Montaż 2025</figcaption></figure>
+  <figure><img src="img/r07.webp" width="373" height="280" loading="lazy" alt="Panele na dachu nowego domu parterowego"><figcaption>Montaż 2023</figcaption></figure>
+  <figure><img src="img/r04.webp" width="373" height="280" loading="lazy" alt="Instalacja gruntowa z czarnych paneli na trawniku"><figcaption>Montaż 2023</figcaption></figure>
+  <figure><img src="img/r14.webp" width="498" height="280" loading="lazy" alt="Panele na płaskim dachu budynku, widok z drona"><figcaption>Montaż 2025</figcaption></figure>
+  <figure><img src="img/r18.webp" width="374" height="280" loading="lazy" alt="Panele fotowoltaiczne na dachu jasnego domu"><figcaption>Montaż 2024</figcaption></figure>
+  <figure><img src="img/r27.webp" width="401" height="280" loading="lazy" alt="Duża instalacja gruntowa na konstrukcji stalowej"><figcaption>Montaż 2017</figcaption></figure>
+  <figure><img src="img/r22.webp" width="373" height="280" loading="lazy" alt="Panele na dachu piętrowego domu z balkonem"><figcaption>Montaż 2022</figcaption></figure>
+  <figure><img src="img/r06.webp" width="498" height="280" loading="lazy" alt="Panele na dachu z czerwoną dachówką, widok z góry"><figcaption>Montaż 2025</figcaption></figure>
+  <figure><img src="img/r25.webp" width="606" height="280" loading="lazy" alt="Instalacja gruntowa w ogrodzie przy domu"><figcaption>Montaż 2024</figcaption></figure>
+  <figure><img src="img/r37.webp" width="320" height="427" loading="lazy" alt="Panele na dachu domu z ogrodem"><figcaption>Montaż 2023</figcaption></figure>
+  <figure><img src="img/r28.webp" width="498" height="280" loading="lazy" alt="Panele na dachu domu, widok z drona"><figcaption>Montaż 2019</figcaption></figure>
+  <figure><img src="img/r33.webp" width="373" height="280" loading="lazy" alt="Instalacja gruntowa wśród drzew"><figcaption>Montaż 2017</figcaption></figure>
+  <figure><img src="img/r29.webp" width="373" height="280" loading="lazy" alt="Panele na dachu domu nad tarasem"><figcaption>Montaż 2021</figcaption></figure>
+  <figure><img src="img/r40.webp" width="373" height="280" loading="lazy" alt="Panele na dachu domu z czerwoną dachówką i balkonem"><figcaption>Montaż 2023</figcaption></figure>
+  <figure><img src="img/r35.webp" width="320" height="427" loading="lazy" alt="Panele na dachu domu jednorodzinnego"><figcaption>Montaż 2023</figcaption></figure>
+  <figure><img src="img/r43.webp" width="400" height="280" loading="lazy" alt="Instalacja gruntowa z dwunastu paneli"><figcaption>Montaż 2017</figcaption></figure>
  </div>
 </section>
 
@@ -478,13 +469,6 @@ form .btn{width:100%}
  <a class="btn btn-zl" href="#kontakt" tabindex="-1">Konsultacja</a>
 </div>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Zdjęcie realizacji">
- <img id="lb-img" alt="">
- <button class="zam" type="button" aria-label="Zamknij">&times;</button>
- <button class="pop" type="button" aria-label="Poprzednie">&lsaquo;</button>
- <button class="nas" type="button" aria-label="Następne">&rsaquo;</button>
- <div class="podp" id="lb-podp"></div>
-</div>
 
 <script>
 (function(){
@@ -504,16 +488,6 @@ form .btn{width:100%}
  addEventListener('pointerup',function(){if(!ciag)return;ciag=false;pas.classList.remove('ciag')});
  function kr(k){pas.scrollBy({left:k*Math.min(pas.clientWidth*.8,900),behavior:'smooth'})}
  d.getElementById('wstecz').onclick=function(){kr(-1)};d.getElementById('dalej').onclick=function(){kr(1)};
- // powiekszenie: zdjecie w natywnym rozmiarze, bez skalowania w gore
- var lb=d.getElementById('lb'),li=d.getElementById('lb-img'),lp=d.getElementById('lb-podp'),fig=[].slice.call(pas.querySelectorAll('figure')),i=0;
- function pokaz(n){i=(n+fig.length)%fig.length;var im=fig[i].querySelector('img');li.src=im.src;li.alt=im.alt;li.style.maxWidth=im.getAttribute('width')+'px';lp.textContent=fig[i].querySelector('figcaption').textContent+' - '+im.alt}
- fig.forEach(function(f,n){f.querySelector('button').addEventListener('click',function(e){if(ruch>6){e.preventDefault();return}pokaz(n);lb.classList.add('otw');lb.querySelector('.zam').focus()})});
- function zamk(){lb.classList.remove('otw')}
- lb.querySelector('.zam').onclick=zamk;lb.querySelector('.pop').onclick=function(){pokaz(i-1)};lb.querySelector('.nas').onclick=function(){pokaz(i+1)};
- lb.addEventListener('click',function(e){if(e.target===lb)zamk()});
- addEventListener('keydown',function(e){if(!lb.classList.contains('otw'))return;if(e.key==='Escape')zamk();if(e.key==='ArrowLeft')pokaz(i-1);if(e.key==='ArrowRight')pokaz(i+1)});
- var tx;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
- lb.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)pokaz(i+(dx<0?1:-1))});
  d.getElementById('form').addEventListener('submit',function(e){e.preventDefault();d.getElementById('info').style.display='block'});
 })();
 </script>
